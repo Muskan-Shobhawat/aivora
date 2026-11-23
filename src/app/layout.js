@@ -14,7 +14,7 @@ const heading = Sora({ subsets: ['latin'], variable: '--font-heading', display: 
 const brandFont = Archivo_Black({ subsets: ['latin'], weight: '400', variable: '--font-brand', display: 'swap' });
 
 export const metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://aivoratechnologies.com'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.aivoraglobal.in'),
   title: {
     default: `${siteConfig.name} | Web, App, AI & Digital Marketing Agency`,
     template: `%s | ${siteConfig.name}`,

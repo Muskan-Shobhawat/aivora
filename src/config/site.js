@@ -5,7 +5,7 @@ export const siteConfig = {
   description:
     'AIVORA Technologies is a full-service digital studio delivering web & app development, AI integrations, design, video, growth marketing and BPO services for ambitious brands.',
   // Form submissions are delivered to this inbox (no backend required).
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'hello@aivoratechnologies.com',
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'technologiesaivora@gmail.com',
   phone: process.env.NEXT_PUBLIC_CONTACT_PHONE || '+91 8741850493',
   whatsapp: '918741850493',
   address: 'Office No. 214, 4-C, Riddhi Siddhi Complex, Madhuban, Udaipur (Rajasthan)',
