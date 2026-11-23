@@ -6,6 +6,7 @@ import PaletteRoundedIcon from '@mui/icons-material/PaletteRounded';
 import MovieFilterRoundedIcon from '@mui/icons-material/MovieFilterRounded';
 import ForumRoundedIcon from '@mui/icons-material/ForumRounded';
 import CampaignRoundedIcon from '@mui/icons-material/CampaignRounded';
+import HeadsetMicRoundedIcon from '@mui/icons-material/HeadsetMicRounded';
 
 const map = {
   web: CodeRoundedIcon,
@@ -15,6 +16,7 @@ const map = {
   video: MovieFilterRoundedIcon,
   social: ForumRoundedIcon,
   marketing: CampaignRoundedIcon,
+  bpo: HeadsetMicRoundedIcon,
 };
 
 export default function ServiceIcon({ name, ...props }) {

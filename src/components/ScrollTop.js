@@ -22,7 +22,7 @@ export default function ScrollTop() {
         sx={{
           position: 'fixed',
           right: { xs: 16, md: 28 },
-          bottom: { xs: 16, md: 28 },
+          bottom: { xs: 84, md: 100 },
           zIndex: 1200,
           color: '#fff',
           background: 'linear-gradient(135deg,#22C3F7,#0A7FD9)',

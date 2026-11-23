@@ -5,6 +5,8 @@ const nextConfig = {
   trailingSlash: true,
   images: { unoptimized: true },
   reactStrictMode: true,
+  // Hide the Next.js "N" dev indicator badge
+  devIndicators: false,
 };
 
 export default nextConfig;

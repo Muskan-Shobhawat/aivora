@@ -7,7 +7,7 @@ import Stack from '@mui/material/Stack';
 import MailOutlineRoundedIcon from '@mui/icons-material/MailOutlineRounded';
 import PhoneRoundedIcon from '@mui/icons-material/PhoneRounded';
 import ScheduleRoundedIcon from '@mui/icons-material/ScheduleRounded';
-import PublicRoundedIcon from '@mui/icons-material/PublicRounded';
+import LocationOnRoundedIcon from '@mui/icons-material/LocationOnRounded';
 import { PageHero, Section, Reveal, GradientText } from '@/components/ui';
 import { FAQSection } from '@/components/sections';
 import ContactForm from '@/components/ContactForm';
@@ -24,7 +24,7 @@ export default function ContactView() {
     { icon: MailOutlineRoundedIcon, title: 'Email us', value: siteConfig.email, href: `mailto:${siteConfig.email}` },
     siteConfig.phone && { icon: PhoneRoundedIcon, title: 'Call us', value: siteConfig.phone, href: `tel:${siteConfig.phone.replace(/\s/g, '')}` },
     { icon: ScheduleRoundedIcon, title: 'Working hours', value: siteConfig.hours },
-    { icon: PublicRoundedIcon, title: 'Location', value: siteConfig.location },
+    { icon: LocationOnRoundedIcon, title: 'Visit us', value: siteConfig.address, href: siteConfig.mapUrl },
   ].filter(Boolean);
 
   return (
@@ -68,7 +68,7 @@ export default function ContactView() {
                       <Box sx={{ minWidth: 0 }}>
                         <Typography sx={{ opacity: 0.75, fontSize: 14 }}>{it.title}</Typography>
                         {it.href ? (
-                          <Box component="a" href={it.href} sx={{ color: '#fff', fontWeight: 700, textDecoration: 'none', wordBreak: 'break-word', '&:hover': { textDecoration: 'underline' } }}>
+                          <Box component="a" href={it.href} {...(it.href.startsWith('http') && { target: '_blank', rel: 'noopener noreferrer' })} sx={{ color: '#fff', fontWeight: 700, textDecoration: 'none', wordBreak: 'break-word', '&:hover': { textDecoration: 'underline' } }}>
                             {it.value}
                           </Box>
                         ) : (

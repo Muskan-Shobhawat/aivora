@@ -63,7 +63,7 @@ export const services = [
     title: 'AI Integrations',
     short: 'Chatbots, automation and custom AI features that make your business smarter.',
     tagline: 'Put AI to work — automate tasks, delight customers and unlock insights.',
-    image: img('photo-1677442136019-21780ecad995'),
+    image: img('photo-1639322537228-f710d846310a'),
     gallery: img('photo-1620712943543-bcc4688e7485', 900),
     overview:
       'We help businesses move from AI curiosity to real results. Our team integrates large language models, computer vision and automation into your products and workflows — securely, responsibly and with measurable ROI.',
@@ -141,7 +141,7 @@ export const services = [
     title: 'Social Media Management',
     short: 'Strategy, content and community management that grows engaged audiences.',
     tagline: 'Consistent, on-brand social presence that builds a real community.',
-    image: img('photo-1611162617474-5b21e879e113'),
+    image: img('photo-1611926653458-09294b3142bf'),
     gallery: img('photo-1563986768609-322da13575f3', 900),
     overview:
       'We manage your social channels end-to-end — strategy, content calendars, design, copywriting, publishing, engagement and reporting — so you can focus on running your business while your brand grows online.',
@@ -185,6 +185,32 @@ export const services = [
       { q: 'How long does SEO take to show results?', a: 'SEO is a long-term investment — most sites see meaningful movement in 3–6 months, with compounding growth after.' },
       { q: 'What ad budget do I need?', a: 'We work with budgets of all sizes and recommend a starting spend based on your goals, industry and competition.' },
       { q: 'Will I be able to see results?', a: 'Yes. You get clear monthly reports and access to dashboards showing traffic, leads, cost per lead and ROI.' },
+    ],
+  },
+  {
+    slug: 'bpo-services',
+    icon: 'bpo',
+    title: 'BPO Services',
+    short: 'Customer support, back-office and data operations handled by a trained, dedicated team.',
+    tagline: 'Outsource the routine work — keep your focus on growing the business.',
+    image: img('photo-1587560699334-cc4ff634909a'),
+    gallery: img('photo-1681164315051-add1906a9b07', 900),
+    overview:
+      'Our Business Process Outsourcing team becomes an extension of yours. From inbound customer support and lead qualification to data entry and back-office administration, we run your day-to-day operations with clear SLAs, quality checks and transparent reporting — so you scale without the overhead of hiring and training.',
+    features: [
+      { title: 'Customer Support', text: 'Inbound calls, email, live chat and WhatsApp support with agreed response times.' },
+      { title: 'Telecalling & Lead Generation', text: 'Outbound calling, lead qualification and appointment setting for your sales team.' },
+      { title: 'Back-Office Operations', text: 'Order processing, CRM updates, documentation and admin tasks handled accurately.' },
+      { title: 'Data Entry & Management', text: 'Data capture, cleansing, catalog updates and record maintenance at scale.' },
+      { title: 'Technical Helpdesk', text: 'First-level technical support and ticket management for your products and users.' },
+      { title: 'Quality & Reporting', text: 'Call audits, QA scorecards and regular performance reports you can act on.' },
+    ],
+    deliverables: ['Dedicated, trained team for your process', 'Standard operating procedures (SOPs) & scripts', 'Defined SLAs and turnaround times', 'Data security & confidentiality agreements', 'Daily / weekly performance reports'],
+    tools: ['Zendesk', 'Freshdesk', 'Zoho CRM', 'HubSpot', 'Salesforce', 'WhatsApp Business', 'Google Workspace', 'MS Excel'],
+    faqs: [
+      { q: 'Which processes can you take over?', a: 'Customer support, telecalling, lead generation, data entry, back-office admin and first-level technical support. If you have a different process in mind, we will scope it with you.' },
+      { q: 'How quickly can a team start?', a: 'Once the process is agreed, we document SOPs, train the team and typically go live within 1–2 weeks.' },
+      { q: 'How do you keep our data secure?', a: 'We sign NDAs, use role-based access to your tools and follow strict data-handling practices for every process.' },
     ],
   },
 ];

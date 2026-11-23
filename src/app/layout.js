@@ -4,6 +4,7 @@ import Providers from '@/components/Providers';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import Preloader from '@/components/Preloader';
+import WhatsAppButton from '@/components/WhatsAppButton';
 import ScrollTop from '@/components/ScrollTop';
 import { siteConfig } from '@/config/site';
 import './globals.css';
@@ -19,7 +20,7 @@ export const metadata = {
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
-  keywords: ['web development', 'app development', 'AI integration', 'graphic design', 'video editing', 'social media management', 'digital marketing', 'SEO', 'AIVORA'],
+  keywords: ['web development', 'app development', 'AI integration', 'graphic design', 'video editing', 'social media management', 'digital marketing', 'SEO', 'BPO services', 'customer support outsourcing', 'AIVORA'],
   openGraph: {
     title: siteConfig.name,
     description: siteConfig.description,
@@ -48,6 +49,7 @@ export default function RootLayout({ children }) {
           <Navbar />
           {children}
           <Footer />
+          <WhatsAppButton />
           <ScrollTop />
         </Providers>
       </body>

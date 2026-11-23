@@ -65,3 +65,23 @@ a {
     scroll-behavior: auto !important;
   }
 }
+
+/* Brand logo colours — brighter in dark mode so it stands out on dark/blue backgrounds */
+:root {
+  --logo-a: #0A7FD9;
+  --logo-b: #22C3F7;
+  --logo-deep: #0450A0;
+  --logo-dot: #1AA3EC;
+  --logo-text: linear-gradient(90deg, #0450A0, #0A7FD9 55%, #22C3F7);
+  --logo-sub: #3C5A78;
+  --logo-glow: none;
+}
+.dark {
+  --logo-a: #38BDF8;
+  --logo-b: #A5EBFF;
+  --logo-deep: #1E90FF;
+  --logo-dot: #7FE0FF;
+  --logo-text: linear-gradient(90deg, #FFFFFF 0%, #C9F1FF 45%, #5CCBFA 100%);
+  --logo-sub: rgba(235, 245, 255, 0.85);
+  --logo-glow: drop-shadow(0 0 10px rgba(56, 189, 248, 0.45));
+}

@@ -13,7 +13,7 @@ import FacebookRoundedIcon from '@mui/icons-material/FacebookRounded';
 import XIcon from '@mui/icons-material/X';
 import MailOutlineRoundedIcon from '@mui/icons-material/MailOutlineRounded';
 import PhoneRoundedIcon from '@mui/icons-material/PhoneRounded';
-import PublicRoundedIcon from '@mui/icons-material/PublicRounded';
+import LocationOnRoundedIcon from '@mui/icons-material/LocationOnRounded';
 import Logo from './Logo';
 import { siteConfig, navLinks } from '@/config/site';
 import { services } from '@/data/services';
@@ -104,7 +104,7 @@ export default function Footer() {
               {siteConfig.phone && (
                 <ContactLine icon={<PhoneRoundedIcon fontSize="small" />} href={`tel:${siteConfig.phone.replace(/\s/g, '')}`} text={siteConfig.phone} />
               )}
-              <ContactLine icon={<PublicRoundedIcon fontSize="small" />} text={siteConfig.location} />
+              <ContactLine icon={<LocationOnRoundedIcon fontSize="small" />} href={siteConfig.mapUrl} text={siteConfig.address} />
             </Stack>
           </Grid>
         </Grid>
@@ -130,7 +130,7 @@ function ContactLine({ icon, text, href }) {
         {icon}
       </Box>
       {href ? (
-        <Box component="a" href={href} sx={{ ...linkSx, wordBreak: 'break-all' }}>{text}</Box>
+        <Box component="a" href={href} {...(href.startsWith('http') && { target: '_blank', rel: 'noopener noreferrer' })} sx={{ ...linkSx, wordBreak: 'break-word' }}>{text}</Box>
       ) : (
         <Typography color="text.secondary" fontSize={15}>{text}</Typography>
       )}

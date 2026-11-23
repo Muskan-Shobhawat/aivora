@@ -41,7 +41,7 @@ export default function AboutView() {
           <Grid size={{ xs: 12, md: 6 }}>
             <Reveal x={-40} y={0}>
               <Box sx={{ position: 'relative' }}>
-                <SmartImage src={img('photo-1600880292203-757bb62b4baf', 1000)} alt="AIVORA team discussing a project" ratio="5 / 4" sx={{ borderRadius: 6 }} />
+                <SmartImage src={img('photo-1776248783518-400b6d0da64c', 1000)} alt="Team together in a conference room" ratio="5 / 4" sx={{ borderRadius: 6 }} />
                 <Box
                   sx={{
                     position: { xs: 'relative', sm: 'absolute' },
@@ -150,13 +150,13 @@ export default function AboutView() {
           position: 'relative',
           py: { xs: 9, md: 12 },
           color: '#fff',
-          background: `linear-gradient(120deg, rgba(4,80,160,.94), rgba(10,127,217,.86)), url(${img('photo-1552664730-d307ca884978', 1600)}) center/cover fixed`,
+          background: `linear-gradient(120deg, rgba(4,80,160,.94), rgba(10,127,217,.86)), url(${img('photo-1568992687947-868a62a9f521', 1600)}) center/cover fixed`,
         }}
       >
         <Box sx={{ maxWidth: 1152, mx: 'auto', px: 3 }}>
           <Grid container spacing={4}>
             {[
-              { n: 7, s: '+', l: 'Digital services' },
+              { n: 8, s: '+', l: 'Business services' },
               { n: 4, s: '', l: 'Step proven process' },
               { n: 24, s: 'h', l: 'Enquiry response' },
               { n: 100, s: '%', l: 'Commitment to quality' },
