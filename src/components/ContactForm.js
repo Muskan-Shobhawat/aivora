@@ -53,6 +53,9 @@ export default function ContactForm({ defaultService = '', compact = false }) {
       return;
     }
     setLoading(true);
+    // Unique reference + timestamp so every enquiry arrives as its own email (Gmail won't thread them together).
+    const ref = Date.now().toString(36).toUpperCase().slice(-6);
+    const submittedAt = new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata', dateStyle: 'medium', timeStyle: 'short' });
     try {
       const res = await fetch(`https://formsubmit.co/ajax/${siteConfig.email}`, {
         method: 'POST',
@@ -65,19 +68,30 @@ export default function ContactForm({ defaultService = '', compact = false }) {
           Service: values.service || 'General enquiry',
           Budget: values.budget || '—',
           Message: values.message,
-          _subject: `New enquiry: ${values.service || 'General'} — ${values.name}`,
+          Reference: `#${ref}`,
+          Submitted: `${submittedAt} IST`,
+          _subject: `New enquiry #${ref} · ${values.service || 'General'} — ${values.name} (${submittedAt})`,
           _replyto: values.email,
           _template: 'table',
           _captcha: 'false',
         }),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || 'Submission failed');
+      if (!res.ok || String(data.success) !== 'true') {
+        const err = new Error(data.message || 'Submission failed');
+        err.activation = /activat/i.test(data.message || '');
+        throw err;
+      }
       setSent(true);
       setValues(initial(defaultService));
       setToast({ severity: 'success', msg: 'Thanks! Your message has been sent.' });
     } catch (err) {
-      setToast({ severity: 'error', msg: `Sorry, something went wrong. Please email us at ${siteConfig.email}` });
+      setToast(
+        err.activation
+          ? { severity: 'info', msg: `Almost there — this form needs a one-time activation. Check ${siteConfig.email} for the FormSubmit "Activate Form" email.` }
+          : { severity: 'error', msg: `Sorry, something went wrong. Please email us at ${siteConfig.email}` }
+      );
+      console.error('Form submission failed:', err);
     } finally {
       setLoading(false);
     }
