@@ -13,7 +13,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { siteConfig } from '@/config/site';
 import { services } from '@/data/services';
 
-const budgets = ['Under $1,000', '$1,000 – $5,000', '$5,000 – $15,000', '$15,000+', 'Not sure yet'];
+const budgets = ['Under ₹50,000', '₹50,000 – ₹2,00,000', '₹2,00,000 – ₹5,00,000', '₹5,00,000+', 'Not sure yet'];
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 const initial = (service) => ({ name: '', email: '', phone: '', company: '', service: service || '', budget: '', message: '' });
