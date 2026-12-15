@@ -7,10 +7,10 @@ import Typography from '@mui/material/Typography';
 import IconButton from '@mui/material/IconButton';
 import Divider from '@mui/material/Divider';
 import Stack from '@mui/material/Stack';
-import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import InstagramIcon from '@mui/icons-material/Instagram';
 import FacebookRoundedIcon from '@mui/icons-material/FacebookRounded';
-import XIcon from '@mui/icons-material/X';
+// MUI has no Threads icon; its logo is an @-style glyph.
+import ThreadsIcon from '@mui/icons-material/AlternateEmailRounded';
 import MailOutlineRoundedIcon from '@mui/icons-material/MailOutlineRounded';
 import PhoneRoundedIcon from '@mui/icons-material/PhoneRounded';
 import LocationOnRoundedIcon from '@mui/icons-material/LocationOnRounded';
@@ -19,10 +19,9 @@ import { siteConfig, navLinks } from '@/config/site';
 import { services } from '@/data/services';
 
 const socials = [
-  { icon: LinkedInIcon, href: siteConfig.socials.linkedin, label: 'LinkedIn' },
   { icon: InstagramIcon, href: siteConfig.socials.instagram, label: 'Instagram' },
   { icon: FacebookRoundedIcon, href: siteConfig.socials.facebook, label: 'Facebook' },
-  { icon: XIcon, href: siteConfig.socials.x, label: 'X' },
+  { icon: ThreadsIcon, href: siteConfig.socials.threads, label: 'Threads' },
 ];
 
 const linkSx = {

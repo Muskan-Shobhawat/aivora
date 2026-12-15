@@ -14,10 +14,9 @@ export const siteConfig = {
     encodeURIComponent('Riddhi Siddhi Complex, Madhuban, Udaipur, Rajasthan'),
   hours: 'Mon – Sat, 10:00 AM – 7:00 PM',
   socials: {
-    linkedin: '#',
-    instagram: '#',
-    facebook: '#',
-    x: '#',
+    instagram: 'https://www.instagram.com/aivoraglobaltech',
+    facebook: 'https://www.facebook.com/share/1EHJiN1ZSf/',
+    threads: 'https://www.threads.com/@aivoraglobaltech',
   },
 };
 
